@@ -10,7 +10,7 @@ Platform and data connectivity engineer. I work on Go and Java data drivers that
 
 **Arma 3** (maintainer of ACE3 and HEMTT)
 
-- [ACE3](https://github.com/acemod/ACE3/pulls?q=is%3Apr+author%3ALinkIsGrim+is%3Amerged): maintainer, 85+ merged PRs
+- [ACE3](https://github.com/acemod/ACE3/pulls?q=is%3Apr+author%3ALinkIsGrim+is%3Amerged): maintainer, 200+ merged PRs
 - [HEMTT](https://github.com/BrettMayson/HEMTT/pulls?q=is%3Apr+author%3ALinkIsGrim+is%3Amerged): maintainer; SQF lints and language server work, in Rust
 - [CBA_A3](https://github.com/CBATeam/CBA_A3/pulls?q=is%3Apr+author%3ALinkIsGrim+is%3Amerged): 15+ merged PRs, including performance work on per-frame handlers and string functions
 
